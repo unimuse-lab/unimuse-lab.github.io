@@ -26,7 +26,7 @@ VRChatアバター改変の初心者向け手順書です。
 
 - BOOTHショップ: https://unimuselab.booth.pm/
 - X: [@Unimuselab](https://x.com/Unimuselab)
-- Kaidoki（開発リポジトリ）: https://github.com/unimuse-lab/Kaidoki
+- Kaidoki: https://kaidokivr.com
 
 ## このリポジトリについて
 
